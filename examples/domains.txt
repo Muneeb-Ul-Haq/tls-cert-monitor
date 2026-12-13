@@ -1,0 +1,4 @@
+# One domain per line; optional :port. Lines starting with # are comments.
+example.com
+github.com
+wikipedia.org

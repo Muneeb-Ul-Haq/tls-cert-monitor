@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tls-cert-monitor"
+version = "0.1.0"
+description = "Check TLS certificates for a list of domains and warn before they expire."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muneeb Ul Haq" }]
+keywords = ["tls", "ssl", "certificate", "monitoring", "devops", "security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Monitoring",
+]
+
+[project.scripts]
+tls-cert-monitor = "tls_cert_monitor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
